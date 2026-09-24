@@ -36,6 +36,7 @@ const AdminRevenueReportsPage = lazy(() => import('./pages/AdminRevenueReports/A
 const AdminSettingsPage = lazy(() => import('./pages/AdminSettings/AdminSettingsPage'));
 const AdminWarningsPage = lazy(() => import('./pages/AdminWarnings/AdminWarningsPage'));
 const AdminFeedbacksPage = lazy(() => import('./pages/AdminFeedbacks/AdminFeedbacksPage'));
+const AdminRecordingsPage = lazy(() => import('./pages/AdminRecordings/AdminRecordingsPage'));
 const AdminPoliciesPage = lazy(() => import('./pages/AdminPolicies/AdminPoliciesPage'));
 const QuestionBankPage = lazy(() => import('./pages/QuestionBank/QuestionBankPage'));
 const AssessmentsPage = lazy(() => import('./pages/Assessments/AssessmentsPage'));
@@ -186,6 +187,7 @@ function App() {
               />
               <Route path="warnings" element={guard(<AdminWarningsPage />, 'warning.view')} />
               <Route path="feedbacks" element={guard(<AdminFeedbacksPage />, 'feedback.view')} />
+              <Route path="recordings" element={guard(<AdminRecordingsPage />, undefined, true)} />
               <Route path="policies" element={guard(<AdminPoliciesPage />, 'policy.view')} />
               <Route path="resources" element={<Navigate to="/admin-portal/resources/subjects" replace />} />
               <Route path="resources/subjects" element={guard(<AdminSubjectsPage />, 'lookup.view')} />
